@@ -1,0 +1,25 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Install (no models are downloaded in CI)
+        run: pip install ollama==0.6.5 openai==3.68.0 numpy==2.5.5 jsonschema==4.26.0 pytest==9.2.0
+      - name: No keys or tokens in the repository
+        run: "! grep -rIlE '(sk-[A-Za-z0-9_-]{20,}|hush-[A-Za-z0-9]{16,}|gh[pousr]_[A-Za-z0-9]{20,})' --exclude-dir=.git ."
+      - name: No model files in the repository
+        run: "! find . -name '*.gguf' -o -name '*.safetensors' | grep ."
+      - name: Every file compiles
+        run: python -m compileall -q .
+      - name: Tests of every chapter, with fake model clients
+        run: |
+          for d in chapters/*/; do
+            if [ -d "$d/tests" ]; then
+              echo "== $d"; (cd "$d" && python -m pytest -q -p no:cacheprovider) || exit 1
+            fi
+          done
