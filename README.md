@@ -11,6 +11,7 @@ local beats the cloud. Python 3.14, Ollama 0.40.22, llama.cpp 1.1.1, Qwen3.5 and
 The root of this repository is the newest version of Hush; each chapter's version is in `chapters/`:
 
 - [1. A Model That Never Phones Home](chapters/01-a-model-that-never-phones-home)
+- [2. Will It Fit in RAM?](chapters/02-will-it-fit-in-ram)
 
 ## Run it
 
@@ -19,7 +20,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ollama pull qwen3.5:4b-q4_K_M
-python ask.py notes/2026-10-03-client-kestrel-kickoff.md "When is the next Kestrel review?"
+python ask.py notes/2026-01-27-router-and-wifi-setup.md "When does the visitor wifi turn off?"
 ```
 
 Every chapter folder is a complete project: `cd chapters/03-shrink-models-without-breaking-them` and run the same
