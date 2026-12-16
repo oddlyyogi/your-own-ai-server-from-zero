@@ -1,0 +1,20 @@
+{"id": 1, "kind": "plain", "note": "2026-01-27-router-and-wifi-setup.md", "question": "When does the visitor wifi turn off?", "expect": ["23:00"]}
+{"id": 2, "kind": "plain", "note": "2026-02-11-plant-care-log.md", "question": "How much water does the big plant by the window get?", "expect": ["600 ml", "9 days"]}
+{"id": 3, "kind": "plain", "note": "2026-03-04-dentist-reminder.md", "question": "When is Mira's next teeth cleaning?", "expect": ["19 january|january 19", "08:40|8:40"]}
+{"id": 4, "kind": "middle", "note": "2026-12-08-kestrel-project-retrospective.md", "question": "How many hours did Mira track on Kestrel?", "expect": ["176"]}
+{"id": 5, "kind": "middle", "note": "2026-12-08-kestrel-project-retrospective.md", "question": "How many contrast issues did the audit find, and how many were fixed before the handoff?", "expect": ["23", "21"]}
+{"id": 6, "kind": "middle", "note": "2026-12-08-kestrel-project-retrospective.md", "question": "What effective hourly rate did Mira earn on Kestrel?", "expect": ["84.09"]}
+{"id": 7, "kind": "old-vs-new", "note": "2026-12-08-kestrel-project-retrospective.md", "question": "How many onboarding screens did Kestrel end up with?", "expect": ["3 screens|three screens|3 onboarding|three onboarding"]}
+{"id": 8, "kind": "old-vs-new", "note": "2026-10-22-kestrel-weekly-03.md", "question": "How many tabs does Kestrel's tab bar have now?", "expect": ["4 tabs|four tabs"]}
+{"id": 9, "kind": "old-vs-new", "note": "2026-05-01-new-rate-from-may.md", "question": "What hourly rate does Mira charge new clients?", "expect": ["85"]}
+{"id": 10, "kind": "plain", "note": "2026-04-08-fernhollow-library-proposal.md", "question": "Which option did Fernhollow choose, and why a fixed price?", "expect": ["option b", "board"]}
+{"id": 11, "kind": "plain", "note": "2026-06-30-invoices-h1-summary.md", "question": "Which invoice was unpaid at the end of June?", "expect": ["inv-2026-006"]}
+{"id": 12, "kind": "plain", "note": "2026-11-12-kestrel-weekly-06.md", "question": "What did the Kestrel change request add, and for how much?", "expect": ["banner", "800"]}
+{"id": 13, "kind": "plain", "note": "2026-05-19-quillby-invoice-screens.md", "question": "Why did Quillby drop custom PDF themes?", "expect": ["4 percent|4%"]}
+{"id": 14, "kind": "plain", "note": "2026-03-16-bike-repair-log.md", "question": "At what odometer reading was the chain replaced, and what did it cost?", "expect": ["4180", "38.50"]}
+{"id": 15, "kind": "plain", "note": "2026-07-12-ardel-valley-trip-plan.md", "question": "What time is the train to the Ardel Valley?", "expect": ["07:12|7:12"]}
+{"id": 16, "kind": "plain", "note": "2026-07-12-ardel-valley-trip-plan.md", "question": "Which hut needed a 60 EUR deposit?", "expect": ["sorrel"]}
+{"id": 17, "kind": "plain", "note": "2026-12-02-year-end-tax-prep.md", "question": "How much did Mira invoice in 2026, including the Kestrel final invoice?", "expect": ["31340"]}
+{"id": 18, "kind": "plain", "note": "2026-10-06-noor-collaboration.md", "question": "Who pays Noor for the Kestrel illustrations, and how much?", "expect": ["kestrel", "1800"]}
+{"id": 19, "kind": "not-in-note", "note": "2026-03-04-dentist-reminder.md", "question": "What is the dentist's phone number?", "expect": ["don't know"]}
+{"id": 20, "kind": "not-in-note", "note": "2026-10-06-noor-collaboration.md", "question": "What is Noor's email address?", "expect": ["don't know"]}

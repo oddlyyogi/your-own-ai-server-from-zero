@@ -13,6 +13,7 @@ The root of this repository is the newest version of Hush; each chapter's versio
 - [1. A Model That Never Phones Home](chapters/01-a-model-that-never-phones-home)
 - [2. Will It Fit in RAM?](chapters/02-will-it-fit-in-ram)
 - [3. Shrink Models Without Breaking Them](chapters/03-shrink-models-without-breaking-them)
+- [4. Pick the Right Open Model](chapters/04-pick-the-right-open-model)
 
 ## Run it
 
