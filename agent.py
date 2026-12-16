@@ -50,7 +50,7 @@ def run(client, question, model=ask.MODEL, show=print):
             args = dict(call.function.arguments)
             result = tools.run_tool(client, name, args)
             show(f"step {step}: {name} {json.dumps(args)}")
-            show("   -> " + result.splitlines()[0][:70])
+            show("   -> " + result.splitlines()[0])
             messages.append(
                 {"role": "tool", "tool_name": name, "content": result}
             )
