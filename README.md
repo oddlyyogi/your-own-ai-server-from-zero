@@ -16,6 +16,7 @@ The root of this repository is the newest version of Hush; each chapter's versio
 - [4. Pick the Right Open Model](chapters/04-pick-the-right-open-model)
 - [5. Same Model, Three Engines](chapters/05-same-model-three-engines)
 - [6. Search Your Notes Offline](chapters/06-search-your-notes-offline)
+- [7. Give Local Models Real Tools](chapters/07-give-local-models-real-tools)
 
 ## Run it
 
