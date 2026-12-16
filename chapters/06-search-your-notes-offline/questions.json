@@ -1,0 +1,27 @@
+[
+  {
+    "note": "2026-02-11-plant-care-log.md",
+    "question": "How much water does the big plant by the window get?",
+    "expect": ["600 ml", "9 days"]
+  },
+  {
+    "note": "2026-12-08-kestrel-project-retrospective.md",
+    "question": "How many hours did Mira track on Kestrel?",
+    "expect": ["176"]
+  },
+  {
+    "note": "2026-12-08-kestrel-project-retrospective.md",
+    "question": "How many contrast issues did the audit find, how many fixed?",
+    "expect": ["23", "21"]
+  },
+  {
+    "note": "2026-03-16-bike-repair-log.md",
+    "question": "At what km was the chain replaced, and what did it cost?",
+    "expect": ["4180", "38.50"]
+  },
+  {
+    "note": "2026-03-04-dentist-reminder.md",
+    "question": "What is the dentist's phone number?",
+    "expect": ["don't know"]
+  }
+]
