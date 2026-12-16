@@ -14,6 +14,7 @@ The root of this repository is the newest version of Hush; each chapter's versio
 - [2. Will It Fit in RAM?](chapters/02-will-it-fit-in-ram)
 - [3. Shrink Models Without Breaking Them](chapters/03-shrink-models-without-breaking-them)
 - [4. Pick the Right Open Model](chapters/04-pick-the-right-open-model)
+- [5. Same Model, Three Engines](chapters/05-same-model-three-engines)
 
 ## Run it
 

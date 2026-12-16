@@ -1,1 +1,1 @@
-FROM ../models/Qwen3.5-4B-Q8_0.gguf
+FROM ../models/Qwen3.5-4B-Q4_K_M.gguf

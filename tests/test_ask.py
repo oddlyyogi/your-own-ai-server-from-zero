@@ -50,11 +50,61 @@ def test_main_reads_the_note_file(tmp_path, monkeypatch, capsys):
     assert "23:00" in sent
 
 
-def test_main_without_arguments_prints_usage(monkeypatch):
+def test_main_without_arguments_prints_usage(monkeypatch, capsys):
     monkeypatch.setattr("sys.argv", ["ask.py"])
     try:
         ask.main()
-    except SystemExit as stop:
-        assert "usage" in str(stop.code)
+    except SystemExit:
+        assert "usage" in capsys.readouterr().err
     else:
         raise AssertionError("expected SystemExit")
+
+
+class FakeOpenAI:
+    """Stands in for openai.OpenAI: records the call, returns a reply."""
+
+    def __init__(self, reply):
+        self.reply = reply
+        self.calls = []
+        self.chat = SimpleNamespace(
+            completions=SimpleNamespace(create=self.create)
+        )
+
+    def create(self, **kwargs):
+        self.calls.append(kwargs)
+        message = SimpleNamespace(content=self.reply)
+        return SimpleNamespace(choices=[SimpleNamespace(message=message)])
+
+
+def test_ask_v1_sends_the_same_settings_to_any_engine():
+    client = FakeOpenAI("23:00")
+    assert ask.ask_v1(client, "local", "note", "q") == "23:00"
+    call = client.calls[0]
+    assert call["model"] == "local"
+    assert call["seed"] == 42
+    assert call["temperature"] == ask.OPTIONS["temperature"]
+    assert call["extra_body"]["top_k"] == ask.OPTIONS["top_k"]
+    kwargs = call["extra_body"]["chat_template_kwargs"]
+    assert kwargs == {"enable_thinking": False}
+    assert call["extra_body"]["reasoning_effort"] == "none"
+
+
+def test_main_with_url_uses_the_openai_client(tmp_path, monkeypatch, capsys):
+    note = tmp_path / "note.md"
+    note.write_text("The guest wifi turns off at 23:00.")
+    fake = FakeOpenAI("23:00")
+    seen = {}
+
+    def make_client(base_url, api_key):
+        seen["url"] = base_url
+        return fake
+
+    monkeypatch.setattr(ask, "OpenAI", make_client)
+    monkeypatch.setattr("sys.argv", [
+        "ask.py", str(note), "When?",
+        "--url", "http://127.0.0.1:9438/v1", "--model", "default_model",
+    ])
+    ask.main()
+    assert capsys.readouterr().out.strip() == "23:00"
+    assert seen["url"] == "http://127.0.0.1:9438/v1"
+    assert fake.calls[0]["model"] == "default_model"
