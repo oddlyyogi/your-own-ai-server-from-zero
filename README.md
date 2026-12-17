@@ -19,6 +19,7 @@ The root of this repository is the newest version of Hush; each chapter's versio
 - [7. Give Local Models Real Tools](chapters/07-give-local-models-real-tools)
 - [8. Serve AI From Your Machine](chapters/08-serve-ai-from-your-machine)
 - [9. Make Local Models Answer Faster](chapters/09-make-local-models-answer-faster)
+- [10. When Local Beats the Cloud](chapters/10-when-local-beats-the-cloud)
 
 ## Run it
 

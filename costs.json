@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "seconds": 0.7772962500021094,
+    "prompt": 514,
+    "output": 21,
+    "passed": true
+  },
+  {
+    "id": 2,
+    "seconds": 3.8400937500009604,
+    "prompt": 563,
+    "output": 57,
+    "passed": true
+  },
+  {
+    "id": 3,
+    "seconds": 2.436627499999304,
+    "prompt": 364,
+    "output": 33,
+    "passed": true
+  },
+  {
+    "id": 4,
+    "seconds": 7.436751790999551,
+    "prompt": 1663,
+    "output": 36,
+    "passed": true
+  },
+  {
+    "id": 5,
+    "seconds": 5.4750932499991904,
+    "prompt": 1671,
+    "output": 54,
+    "passed": true
+  },
+  {
+    "id": 6,
+    "seconds": 7.872409667001193,
+    "prompt": 1664,
+    "output": 77,
+    "passed": true
+  },
+  {
+    "id": 7,
+    "seconds": 8.204880042001605,
+    "prompt": 1665,
+    "output": 85,
+    "passed": true
+  },
+  {
+    "id": 8,
+    "seconds": 6.555090833000577,
+    "prompt": 429,
+    "output": 56,
+    "passed": true
+  },
+  {
+    "id": 9,
+    "seconds": 6.064199707998341,
+    "prompt": 360,
+    "output": 59,
+    "passed": true
+  },
+  {
+    "id": 10,
+    "seconds": 6.11885637499654,
+    "prompt": 455,
+    "output": 51,
+    "passed": true
+  },
+  {
+    "id": 11,
+    "seconds": 9.248433416996704,
+    "prompt": 561,
+    "output": 97,
+    "passed": true
+  },
+  {
+    "id": 12,
+    "seconds": 6.747422374999587,
+    "prompt": 370,
+    "output": 72,
+    "passed": true
+  },
+  {
+    "id": 13,
+    "seconds": 3.821368333999999,
+    "prompt": 372,
+    "output": 41,
+    "passed": true
+  },
+  {
+    "id": 14,
+    "seconds": 6.987576874998922,
+    "prompt": 516,
+    "output": 59,
+    "passed": true
+  },
+  {
+    "id": 15,
+    "seconds": 6.174160584003403,
+    "prompt": 559,
+    "output": 61,
+    "passed": false
+  },
+  {
+    "id": 16,
+    "seconds": 3.04050216700125,
+    "prompt": 558,
+    "output": 13,
+    "passed": true
+  },
+  {
+    "id": 17,
+    "seconds": 7.7996790840006724,
+    "prompt": 559,
+    "output": 104,
+    "passed": true
+  },
+  {
+    "id": 18,
+    "seconds": 2.924845749999804,
+    "prompt": 354,
+    "output": 24,
+    "passed": true
+  },
+  {
+    "id": 19,
+    "seconds": 2.517090833000111,
+    "prompt": 364,
+    "output": 17,
+    "passed": true
+  },
+  {
+    "id": 20,
+    "seconds": 2.759768500000064,
+    "prompt": 347,
+    "output": 31,
+    "passed": true
+  }
+]
